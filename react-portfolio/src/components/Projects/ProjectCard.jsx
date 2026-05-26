@@ -48,6 +48,19 @@ export const ProjectCard = ({ project }) => {
               {skill}
             </li>
           ))}
+          {project.caseStudy && (
+    <li>
+      <a
+        href={project.caseStudy}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={styles.caseStudyTag}
+        onClick={(e) => e.stopPropagation()}
+      >
+        Case Study
+      </a>
+    </li>
+  )}
         </ul>
       </div>
     </a>
