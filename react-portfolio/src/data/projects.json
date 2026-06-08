@@ -33,6 +33,15 @@
     "source": "https://www.figma.com/site/AD3N3dyidE3WOMvj2ZPGCS/Simos-Smart-Watches?node-id=20-435&t=jdePEalJFq4lXyZy-0"
   },
   {
+    "title": "Jazz Helsinki - Event App",
+    "imageSrc": "projects/JazzHelsinki.png",
+    "caseStudy": "https://app.notion.com/p/Case-study-Helsinki-Jazz-Event-App-3794472d35f18095932fe512e3a0ab5e?source=copy_link",
+    "description": "Designed in Figma, focusing on event discovery, visual identity,end-to-end user flow, clarity, usability and a seamless ticket purchasing experience. This project showcases a dark-themed design system, responsive layouts and interactive components built with variables and variants.",
+    "skills": ["UX", "UI", "Figma"],
+    "demo": "assets/projects/JazzHelsinki.mp4",
+    "source": "https://www.figma.com/design/mxVOpDMmJaR5dqjQDlYqBr/Helsinki-Jazz?node-id=98-193&t=CWskeoLKT2yID21r-1"
+  },
+  {
     "title": "Soil Health Dashboard",
     "imageSrc": "projects/SoilHealthDashboard.png",
     "description": "A dashboard that visualizes soil health metrics. The interactive chart was built with Chart.js, dynamic metric toggling and summary cards of current, minimum and maximum values. The emphasis is in state-driven UI updates, reusable components and E2E testing with Cypress to ensure reliable user interactions.",
