@@ -25,7 +25,7 @@ export const About = () => {
                 <li className={styles.aboutItem}>
                     <img src={getImageUrl("about/uiIcon.png")} alt="UI icon" />
                     <div className={styles.aboutItemText}>
-                        <h3>UX Designer</h3>
+                        <h3>UX/UI Designer</h3>
                         <p>I design intuitive user interfaces and user-centered experiences that combine functionality with visual clarity. From wireframes and landing pages to reusable design systems, I aim to create designs that are both engaging and easy to use.</p>
                     </div>
                 </li>
