@@ -111,6 +111,7 @@
   font-weight: 400;
   height: 252px;
   width: 297px;
+  text-wrap: pretty;
 }
 
 .skills {

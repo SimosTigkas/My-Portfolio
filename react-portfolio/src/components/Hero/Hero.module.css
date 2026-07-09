@@ -43,6 +43,7 @@
     -webkit-text-fill-color: transparent;
     -webkit-background-clip: text;
     background-clip: text;
+    text-wrap: pretty;
 }
 
 .contactBtn {
