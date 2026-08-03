@@ -19,7 +19,7 @@
 .content {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: start;
     color: var(--color-text);
     z-index: 1;
 }
@@ -33,6 +33,12 @@
     -webkit-text-fill-color: transparent;
     -webkit-background-clip: text;
     background-clip: text;
+    width: 15ch;
+    white-space: nowrap;
+    overflow: hidden;
+    display: inline-block;
+    clip-path: inset(0 100% 0 0);
+    animation: type 1.5s steps(15) forwards;
 }
 
 .description {
@@ -44,7 +50,14 @@
     -webkit-background-clip: text;
     background-clip: text;
     text-wrap: pretty;
+    min-height: 4.5em;
 }
+
+@keyframes type {
+    from { clip-path: inset(0 100% 0 0); }
+    to   { clip-path: inset(0 0 0 0); }
+}
+
 
 .contactBtn {
     position: relative;
@@ -188,31 +201,32 @@
 }
 
 @keyframes fadeInUp {
-  from {
+from {
     opacity: 0;
     transform: translateY(16px);
-  }
-  to {
+}
+to {
     opacity: 1;
     transform: translateY(0);
-  }
+}
 }
 
 @keyframes floating {
-    0% {
-        transform: translate(0 ,0px);
-    }
-    50% {
-        transform: translate(0, 10px);
-    }
-    100% {
-        transform: translate(0, 0px);
-    }
+0% {
+    transform: translate(0 ,0px);
+}
+50% {
+    transform: translate(0, 10px);
+}
+100% {
+    transform: translate(0, 0px);
+}
 }
 
 @media screen and (max-width: 830px) {
     .container {
         flex-direction: column-reverse;
+        align-items: center;
         text-align: center;
         margin: 40px;
         margin-bottom: 15%;
@@ -245,8 +259,7 @@
         font-size: 17px;
         padding: 12px 18px;
         margin: 8px;
-        width: 60%;
-        max-width: 200px;
+        width: 200px;
         align-self: center;
         left: auto;
         top: 25px;
@@ -272,8 +285,7 @@
 
     .contactBtn,
     .resumeBtn {
-        width: 80%;
-        max-width: 150px;
+        width: 150px;
         text-align: center;
         font-size: 14px;
         left:auto;

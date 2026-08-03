@@ -3,6 +3,7 @@ import { getImageUrl } from "../../utils";
 import styles from "./Hero.module.css";
 import CV from "../../file/hero/CV.pdf";
 import { useRef } from "react";
+import { TypeAnimation } from 'react-type-animation';
 
 export const Hero = () => {
         const btnRef = useRef(null);
@@ -47,7 +48,7 @@ export const Hero = () => {
     return <section id="home" className={styles.container}>
         <div className={styles.content}>
             <h1 className={styles.title}>Hi, I'm Simos!!</h1>
-            <p className={styles.description}>Frontend engineer focused on creating responsive, accessible and user-friendly web applications. I combine modern frontend development with thoughtful UX/UI design to build seamless digital experiences.</p>
+            <TypeAnimation sequence={[1510,'Frontend engineer focused on creating responsive, accessible and user-friendly web applications. I combine modern frontend development with thoughtful UX/UI design to build seamless digital experiences.']} wrapper="p" className={styles.description} speed={75} cursor={false}/>
             <a href={CV} className={styles.resumeBtn} download>Download CV</a>
             <a href="#contact" className={styles.contactBtn} ref={btnRef} onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave}>
                 Contact me
