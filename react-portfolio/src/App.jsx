@@ -9,6 +9,7 @@ import { Contact } from "./components/Contact/Contact";
 function App() {
   return (<div className={styles.App}>
     <Navbar />
+    <div className={styles.bar} />
     <Hero />
     <About />
     <Experience />
