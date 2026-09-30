@@ -12,21 +12,21 @@ export const About = () => {
                     <img src={getImageUrl("about/cursorIcon.png")} alt="Cursor icon" />
                     <div className={styles.aboutItemText}>
                         <h3>Frontend Engineer</h3>
-                        <p>I build responsive, accessible and high-performance web applications using React, JavaScript, TypeScript and modern CSS. My focus is on creating intuitive, scalable interfaces that deliver a seamless experience across all devices.</p>
+                        <p>I build responsive, accessible web applications with React, TypeScript and modern CSS. RPS-League, my full-stack league app, is the best example of how I work, from the API to the UI.</p>
                     </div>
                 </li>
                 <li className={styles.aboutItem}>
                     <img src={getImageUrl("about/serverIcon.png")} alt="Server icon" />
                     <div className={styles.aboutItemText}>
                         <h3>Software Engineer</h3>
-                        <p>I enjoy solving complex problems and designing maintainable software solutions. I write clean, efficient and scalable code while continuously learning new technologies and best practices to build reliable applications that stand the test of time.</p>
+                        <p>I studied software engineering at Hive Helsinki, mostly in C and C++, and hold a BSc in Mathematics. I like working close to the logic. In projects like RPS-League and DOPC, I focused on clear structure and edge-case handling.</p>
                     </div>
                 </li>
                 <li className={styles.aboutItem}>
                     <img src={getImageUrl("about/uiIcon.png")} alt="UI icon" />
                     <div className={styles.aboutItemText}>
                         <h3>UX/UI Designer</h3>
-                        <p>I design intuitive user interfaces and user-centered experiences that combine functionality with visual clarity. From wireframes and landing pages to reusable design systems, I aim to create designs that are both engaging and easy to use.</p>
+                        <p>I design in Figma, from wireframes to interactive prototypes, using Auto Layout, variables and reusable components. My smartwatch landing page case study shows the full process and my Helsinki jazz app shows how I structure a design system.</p>
                     </div>
                 </li>
             </ul>
