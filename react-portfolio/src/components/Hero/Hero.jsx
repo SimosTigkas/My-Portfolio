@@ -48,7 +48,7 @@ export const Hero = () => {
     return <section id="home" className={styles.container}>
         <div className={styles.content}>
             <h1 className={styles.title}>Hi, I'm Simos!</h1>
-            <TypeAnimation sequence={[1510,'I am a frontend engineer and UX/UI designer based in Espoo. I build with React and TypeScript and design in Figma, so I understand both sides of the handoff. Recent work includes RPS-League, a full-stack rock-paper-scissors app, and a Helsinki jazz event discovery concept.']} wrapper="p" className={styles.description} speed={75} cursor={false}/>
+            <TypeAnimation sequence={[1510,'I am a frontend engineer and UX/UI designer based in Espoo. I build with React and TypeScript and design in Figma, so I understand both sides of the handoff. Recent work includes a soil health dashboard (React, Chart.js, Cypress), RPS-League, a full-stack rock-paper-scissors app, and a Helsinki jazz event discovery concept.']} wrapper="p" className={styles.description} speed={75} cursor={false}/>
             <a href={CV} className={styles.resumeBtn} download>Download CV</a>
             <a href="#contact" className={styles.contactBtn} ref={btnRef} onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave}>
                 Contact me
