@@ -3,7 +3,7 @@
     "title": "Inventory & Pricing Service",
     "imageSrc": "projects/InventoryPricingService.png",
     "description": "A Go REST API that keeps a merchant's stock and prices correct when many orders arrive at once. Reservations lock rows in PostgreSQL transactions so the last item is never sold twice, and every price change is audited. Includes a React + TypeScript dashboard, Docker Compose and CI.",
-    "skills": ["Go", "PostgreSQL", "React", "TS", "Docker"],
+    "skills": ["Go", "PostgreSQL", "React", "TS"],
     "demo": "assets/projects/InventoryPricingService.mp4",
     "source": "https://github.com/SimosTigkas/inventory-pricing-service"
   },
