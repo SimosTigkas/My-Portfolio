@@ -19,7 +19,7 @@ export const About = () => {
                     <img src={getImageUrl("about/serverIcon.png")} alt="Server icon" />
                     <div className={styles.aboutItemText}>
                         <h3>Software Engineer</h3>
-                        <p>I studied software engineering at Hive Helsinki, mostly in C and C++, and hold a BSc in Mathematics. I like working close to the logic. In projects like RPS-League and DOPC, I focused on clear structure and edge-case handling.</p>
+                        <p>I studied software engineering at Hive Helsinki, mostly in C and C++, and hold a BSc in Mathematics. I like working close to the logic. My Inventory & Pricing Service, a Go and PostgreSQL API, keeps stock correct when many orders arrive at once, and its concurrency tests prove it.</p>
                     </div>
                 </li>
                 <li className={styles.aboutItem}>
