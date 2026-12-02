@@ -12,8 +12,8 @@ function App() {
     <div className={styles.bar} />
     <Hero />
     <About />
-    <Experience />
     <Projects />
+    <Experience />
     <Contact />
   </div>);
 }

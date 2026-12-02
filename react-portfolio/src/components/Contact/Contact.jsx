@@ -23,8 +23,10 @@ export const Contact = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={(e) => e.stopPropagation()}
+                aria-label="Email Simos (opens in a new tab)"
+                title="Email"
                 >
-                    <MdOutlineMail/>
+                    <MdOutlineMail aria-hidden="true"/>
                 </a>
             </li>
             <li>
@@ -34,8 +36,10 @@ export const Contact = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={(e) => e.stopPropagation()}
+                aria-label="LinkedIn profile (opens in a new tab)"
+                title="LinkedIn"
                 >
-                    <AiOutlineLinkedin/>
+                    <AiOutlineLinkedin aria-hidden="true"/>
                 </a>
             </li>
             <li>
@@ -45,8 +49,10 @@ export const Contact = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={(e) => e.stopPropagation()}
+                aria-label="Message on WhatsApp (opens in a new tab)"
+                title="WhatsApp"
                 >
-                    <FaWhatsapp />
+                    <FaWhatsapp aria-hidden="true"/>
                 </a>
             </li>
         </ul>

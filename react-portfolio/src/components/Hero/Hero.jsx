@@ -3,7 +3,6 @@ import { getImageUrl } from "../../utils";
 import styles from "./Hero.module.css";
 import CV from "../../file/hero/CV.pdf";
 import { useRef } from "react";
-import { TypeAnimation } from 'react-type-animation';
 
 export const Hero = () => {
         const btnRef = useRef(null);
@@ -47,14 +46,15 @@ export const Hero = () => {
     };
     return <section id="home" className={styles.container}>
         <div className={styles.content}>
-            <h1 className={styles.title}>Hi, I'm Simos!</h1>
-            <TypeAnimation sequence={[1510,'I am a frontend engineer and UX/UI designer based in Espoo. I build with React and TypeScript and design in Figma, so I understand both sides of the handoff. Recent work includes a soil health dashboard (React, Chart.js, Cypress), RPS-League, a full-stack rock-paper-scissors app, and a Helsinki jazz event discovery concept.']} wrapper="p" className={styles.description} speed={75} cursor={false}/>
+            <h1 className={styles.title}>Hi, I'm Simos Tigkas</h1>
+            <p className={styles.role}>Full-stack developer · React, TypeScript &amp; Go</p>
+            <p className={styles.description}>I build web apps end to end, from concurrency-safe APIs in Go and PostgreSQL to accessible React interfaces. I also design in Figma, so I understand both sides of the handoff. Based in Espoo, Finland.</p>
             <a href={CV} className={styles.resumeBtn} download>Download CV</a>
             <a href="#contact" className={styles.contactBtn} ref={btnRef} onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave}>
                 Contact me
             </a>
         </div>
-        <img src={getImageUrl("hero/heroImage.png")} alt="Hero image of me" className={styles.heroImg}/>
+        <img src={getImageUrl("hero/heroImage.png")} alt="Portrait of Simos Tigkas" className={styles.heroImg}/>
         <div className={styles.topBlur}></div>
         <div className={styles.bottomBlur}></div>
     </section>

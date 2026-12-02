@@ -13,7 +13,7 @@ export const Navbar = () => {
     const [activeSection, setActiveSection] = useState("home");
     useEffect(() => {
         const handleScroll = () => {
-        const sections = ["home", "about", "experience", "projects", "contact"];
+        const sections = ["home", "about", "projects", "education", "contact"];
         let current = null;
     
         sections.forEach((id) => {
@@ -33,32 +33,39 @@ export const Navbar = () => {
         handleScroll();
         return () => window.removeEventListener("scroll", handleScroll);
     }, []);
-    return (<nav className={styles.navbar}>
+    const linkProps = (id, label) => ({
+        href: `#${id}`,
+        className: activeSection === id ? styles.active : "",
+        "aria-label": label,
+        title: label,
+        "aria-current": activeSection === id ? "location" : undefined,
+    });
+    return (<nav className={styles.navbar} aria-label="Main">
         <div className={styles.menu}>
             <ul className={`${styles.menuItems} ${menuOpen ? styles.menuOpen : ""}`} onClick={() => setMenuOpen(false)}>
                 <li>
-                    <a href="#home" className={activeSection === "home" ? styles.active : ""}>
-                        <AiOutlineHome size={25}/>
+                    <a {...linkProps("home", "Home")}>
+                        <AiOutlineHome size={25} aria-hidden="true"/>
                     </a>
                 </li>
                 <li>
-                    <a href="#about" className={activeSection === "about" ? styles.active : ""}>
-                        <TbUserSquare  size={25}/>
+                    <a {...linkProps("about", "About")}>
+                        <TbUserSquare  size={25} aria-hidden="true"/>
                     </a>
                 </li>
                 <li>
-                    <a href="#experience" className={activeSection === "experience" ? styles.active : ""}>
-                        <FiBookOpen size={25}/>
+                    <a {...linkProps("projects", "Projects")}>
+                        <GoProjectSymlink size={25} aria-hidden="true"/>
                     </a>
                 </li>
                 <li>
-                    <a href="#projects" className={activeSection === "projects" ? styles.active : ""}>
-                        <GoProjectSymlink size={25}/>
+                    <a {...linkProps("education", "Skills and education")}>
+                        <FiBookOpen size={25} aria-hidden="true"/>
                     </a>
                 </li>
                 <li>
-                    <a href="#contact" className={activeSection === "contact" ? styles.active : ""}>
-                        <LuMessageSquareText size={25}/>
+                    <a {...linkProps("contact", "Contact")}>
+                        <LuMessageSquareText size={25} aria-hidden="true"/>
                     </a>
                 </li>
             </ul>

@@ -25,32 +25,38 @@
 }
 
 .title {
-    font-size: 35px;
-    font-weight: 900;
+    font-size: 46px;
+    font-weight: 700;
     margin-top: 100px;
-    font-family: var(--font-roboto);
-    background: linear-gradient(90deg, rgba(255, 255, 255, 1) 70%, rgba(255, 255, 255, 0) 120%);
+    background: linear-gradient(90deg, rgba(255, 255, 255, 1) 85%, rgba(255, 255, 255, 0) 160%);
     -webkit-text-fill-color: transparent;
     -webkit-background-clip: text;
     background-clip: text;
-    width: 15ch;
     white-space: nowrap;
-    overflow: hidden;
     display: inline-block;
     clip-path: inset(0 100% 0 0);
-    animation: type 1.5s steps(15) forwards;
+    animation: type 1.5s steps(20) forwards;
+}
+
+.role {
+    margin-top: 12px;
+    font-size: 26px;
+    font-weight: 600;
+    color: hsl(39, 100%, 45%);
+    text-wrap: balance;
 }
 
 .description {
-    font-size: 30px;
-    font-family: var(--font-roboto);
-    font-weight: 550;
-    background: linear-gradient(90deg, rgba(255, 255, 255, 1) 70%, rgba(255, 255, 255, 0) 120%);
+    margin-top: 20px;
+    max-width: 680px;
+    font-size: 24px;
+    font-weight: 400;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 1) 85%, rgba(255, 255, 255, 0) 160%);
     -webkit-text-fill-color: transparent;
     -webkit-background-clip: text;
     background-clip: text;
     text-wrap: pretty;
-    min-height: 4.5em;
+    line-height: 1.5;
 }
 
 @keyframes type {
@@ -238,9 +244,13 @@ to {
     }
 
     .title {
-        font-size: 26px;
+        font-size: 32px;
         margin-top: 25px;
         margin-bottom: 0px;
+    }
+
+    .role {
+        font-size: 20px;
     }
 
     .description {
@@ -268,8 +278,12 @@ to {
 
 @media screen and (max-width: 446px) {
     .title {
-        font-size: 18px;
+        font-size: 26px;
         margin-bottom: 0px;
+    }
+
+    .role {
+        font-size: 16px;
     }
 
     .description {
