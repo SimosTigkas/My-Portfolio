@@ -30,13 +30,34 @@
   margin-top: 14px;
 }
 
+.skillGroups {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+  margin-bottom: 3%;
+}
+
+.skillGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.skillGroupLabel {
+  color: hsl(39, 100%, 45%);
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
 .skills {
   width: 100%;
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-evenly;
+  justify-content: center;
   gap: 37px;
-  margin-bottom: 3%;
 }
 
 .skill {
@@ -256,6 +277,15 @@
   }
   .skill p {
     font-size: 14px;
+  }
+  .skills {
+    gap: 20px;
+  }
+  .skillGroups {
+    gap: 32px;
+  }
+  .skillGroupLabel {
+    font-size: 17px;
   }
   .skillImageContainer img {
     width: 30px;

@@ -1,54 +1,67 @@
 [
   {
     "title": "HTML",
-    "imageSrc": "skills/html.png"
+    "imageSrc": "skills/html.png",
+    "group": "Frontend"
   },
   {
     "title": "CSS",
-    "imageSrc": "skills/css.png"
-  },
-  {
-    "title": "React",
-    "imageSrc": "skills/react.png"
+    "imageSrc": "skills/css.png",
+    "group": "Frontend"
   },
   {
     "title": "JavaScript",
-    "imageSrc": "skills/javascript.png"
-  },
-  {
-    "title": "Git",
-    "imageSrc": "skills/git.png"
-  },
-  {
-    "title": "Docker",
-    "imageSrc": "skills/docker.png"
-  },
-  {
-    "title": "Figma",
-    "imageSrc": "skills/figma.png"
-  },
-  {
-    "title": "Bootstrap",
-    "imageSrc": "skills/bootstrap.png"
+    "imageSrc": "skills/javascript.png",
+    "group": "Frontend"
   },
   {
     "title": "TypeScript",
-    "imageSrc": "skills/typescript.png"
+    "imageSrc": "skills/typescript.png",
+    "group": "Frontend"
+  },
+  {
+    "title": "React",
+    "imageSrc": "skills/react.png",
+    "group": "Frontend"
+  },
+  {
+    "title": "Bootstrap",
+    "imageSrc": "skills/bootstrap.png",
+    "group": "Frontend"
   },
   {
     "title": "Go",
-    "imageSrc": "skills/go.svg"
+    "imageSrc": "skills/go.svg",
+    "group": "Backend & Systems"
   },
   {
     "title": "PostgreSQL",
-    "imageSrc": "skills/postgresql.svg"
-  },
-  {
-    "title": "C++",
-    "imageSrc": "skills/cpp.png"
+    "imageSrc": "skills/postgresql.svg",
+    "group": "Backend & Systems"
   },
   {
     "title": "C",
-    "imageSrc": "skills/c.png"
+    "imageSrc": "skills/c.png",
+    "group": "Backend & Systems"
+  },
+  {
+    "title": "C++",
+    "imageSrc": "skills/cpp.png",
+    "group": "Backend & Systems"
+  },
+  {
+    "title": "Git",
+    "imageSrc": "skills/git.png",
+    "group": "Tools & Design"
+  },
+  {
+    "title": "Docker",
+    "imageSrc": "skills/docker.png",
+    "group": "Tools & Design"
+  },
+  {
+    "title": "Figma",
+    "imageSrc": "skills/figma.png",
+    "group": "Tools & Design"
   }
 ]

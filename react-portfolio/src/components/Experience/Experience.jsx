@@ -4,21 +4,33 @@ import { getImageUrl } from "../../utils";
 import history from "../../data/history.json";
 import styles from "./Experience.module.css";
 
+// The order the skill groups appear in. Each skill in skills.json names its group.
+const SKILL_GROUPS = ["Frontend", "Backend & Systems", "Tools & Design"];
+
 export const Experience = () => {
   return (
     <section className={styles.container} id="education">
       <h2 className={styles.title}>Skills &amp; Education</h2>
       <div className={styles.content}>
-        <div className={styles.skills}>
-          {skills.map((skill, id) => {
-              return (<div key={id} className={styles.skill}>
-                <div className={styles.skillImageContainer}>
-                  <img src={getImageUrl(skill.imageSrc)} alt={skill.title} />
+        <div className={styles.skillGroups}>
+          {SKILL_GROUPS.map((group) => {
+            const labelId = `skills-${group.toLowerCase().replace(/[^a-z]+/g, "-")}`;
+            return (
+              <div key={group} className={styles.skillGroup} role="group" aria-labelledby={labelId}>
+                <h3 id={labelId} className={styles.skillGroupLabel}>{group}</h3>
+                <div className={styles.skills}>
+                  {skills.filter((skill) => skill.group === group).map((skill) => (
+                    <div key={skill.title} className={styles.skill}>
+                      <div className={styles.skillImageContainer}>
+                        <img src={getImageUrl(skill.imageSrc)} alt="" />
+                      </div>
+                      <p>{skill.title}</p>
+                    </div>
+                  ))}
                 </div>
-                <p>{skill.title}</p>
-              </div>)
-          }
-          )}
+              </div>
+            );
+          })}
         </div>
         <ul className={styles.history}>
               {history.map((historyItem, id) => {const handleClick = () => {window.open(historyItem.intro, "_blank", "noopener,noreferrer");};

@@ -236,4 +236,9 @@
   .skill {
     font-size: 12px;
   }
+  /* No hover zoom inside the phone swipe row: touch screens don't hover,
+     and the zoomed card would be clipped by the scrolling row. */
+  .container:hover {
+    transform: none;
+  }
 }

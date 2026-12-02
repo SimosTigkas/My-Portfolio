@@ -50,9 +50,81 @@
     }
 }
 
+/* The dots only exist for the phone swipe row below. */
+.dots {
+    display: none;
+}
+
+/* Phones: one swipeable row instead of a grid. The row reaches the screen
+   edges (the negative margins cancel the section's 10% side margins), and each
+   card is 80% of the screen wide, so a bit of the next card peeks in. */
 @media screen and (max-width: 650px) {
     .title {
         font-size: 28px;
+    }
+
+    .projects {
+        width: auto;
+        margin-left: -12.5%;
+        margin-right: -12.5%;
+        padding: 8px 10vw 30px;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        overscroll-behavior-x: contain;
+        scrollbar-width: none;
+    }
+
+    .projects::-webkit-scrollbar {
+        display: none;
+    }
+
+    .projects:focus-visible {
+        outline: 2px solid hsl(39, 100%, 45%);
+        outline-offset: -2px;
+    }
+
+    .projects > * {
+        flex: 0 0 min(80vw, 345px);
+        scroll-snap-align: center;
+    }
+
+    .dots {
+        display: flex;
+        justify-content: center;
+        gap: 4px;
+    }
+
+    /* The button is 24px so it's easy to tap; the visible dot is 10px. */
+    .dot {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 24px;
+        height: 24px;
+        padding: 0;
+        border: none;
+        background: none;
+        cursor: pointer;
+    }
+
+    .dot::before {
+        content: "";
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.35);
+        transition: background 0.2s ease;
+    }
+
+    .dotActive::before {
+        background: hsl(39, 100%, 45%);
+    }
+
+    .dot:focus-visible {
+        outline: 2px solid hsl(39, 100%, 45%);
+        border-radius: 50%;
     }
 }
 
