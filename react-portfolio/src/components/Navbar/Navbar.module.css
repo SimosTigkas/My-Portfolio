@@ -57,8 +57,6 @@
   justify-content: center;
 }
 
-/* Only on devices that can really hover: on touch screens a tapped link keeps
-   :hover until the next tap, which left two icons highlighted after scrolling. */
 @media (hover: hover) {
   .menuItems a:hover {
     color: hsl(39, 100%, 45%);
