@@ -51,7 +51,7 @@
 }
 
 /* The dots only exist for the phone swipe row below. */
-.dots {
+.controls {
     display: none;
 }
 
@@ -90,10 +90,67 @@
         scroll-snap-align: center;
     }
 
+    .controls {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        margin-left: -12.5%;
+        margin-right: -12.5%;
+    }
+
+    .arrow {
+        flex: 0 0 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        border-radius: 50%;
+        background: none;
+        color: var(--color-text);
+        cursor: pointer;
+        transition: color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease, transform 0.1s ease;
+    }
+
+    .arrow svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .arrow:active:not([aria-disabled="true"]) {
+        transform: scale(0.92);
+    }
+
+    .arrow[aria-disabled="true"] {
+        opacity: 0.3;
+        cursor: default;
+    }
+
+    @media (hover: hover) {
+        .arrow:not([aria-disabled="true"]):hover {
+            color: hsl(39, 100%, 45%);
+            border-color: hsl(39, 100%, 45%);
+        }
+    }
+
+    .arrow:focus-visible {
+        outline: 2px solid hsl(39, 100%, 45%);
+        outline-offset: 2px;
+    }
+
     .dots {
         display: flex;
         justify-content: center;
         gap: 4px;
+    }
+
+    @media (max-width: 359px) {
+        .dots {
+            gap: 0;
+        }
     }
 
     /* The button is 24px so it's easy to tap; the visible dot is 10px. */
